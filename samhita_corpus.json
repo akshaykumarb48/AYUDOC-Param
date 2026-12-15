@@ -1,0 +1,274 @@
+[
+  {
+    "shloka_id": "Ch.Vi.8/95",
+    "text": "Charaka Samhita, Vimana Sthana 8/95",
+    "tags": [
+      "general",
+      "prakriti",
+      "classification",
+      "V",
+      "P",
+      "K"
+    ],
+    "sanskrit": "तत्र प्रकृतयो भवन्ति — वातलाः, पित्तलाः, श्लेष्मलाः, संसृष्टाः, समधातवश्च।",
+    "iast": "Tatra prakritayo bhavanti — vatalah, pittalah, shleshmalah, samsrishtah, samadhatavashcha.",
+    "summary_en": "Human constitutions (Prakriti) are determined at conception by Dosha predominance: Ekadoshaja (Vata, Pitta, Kapha), Dwandwaja (dual-Dosha combinations), and Samadhatu (balanced Tridosha).",
+    "summary_hi": "गर्भाधान के समय दोषों की प्रधानता से प्रकृति का निर्माण होता है: एकदोषज (वात, पित्त, कफ), द्वन्द्वज (दो दोषों का संयोग) तथा समधातु (समप्रकृति)।"
+  },
+  {
+    "shloka_id": "Ch.Vi.8/98",
+    "text": "Charaka Samhita, Vimana Sthana 8/98",
+    "tags": [
+      "V",
+      "vata",
+      "traits",
+      "sharirika",
+      "manasika"
+    ],
+    "sanskrit": "वातो हि रूक्षलघुचलबहुशीघ्रशीतपरुषविशदः। तस्य रौक्ष्याद्वातला रूक्षापचिताल्पशरीराः... शीघ्रसमारम्भक्षोभविकाराः।",
+    "iast": "Vato hi ruksha-laghu-chala-bahu-shighra-shita-parusha-vishadah. Tasya raukshyad vatala ruksha-apachita-alpa-sharirah... shighra-samarambha-kshobha-vikarah.",
+    "summary_en": "Vata Prakriti expresses Ruksha (dry), Laghu (light), Chala (mobile), and Shita (cold) qualities: lean/dry physique, cracking joints, light sleep, cold intolerance, rapid grasp with quick forgetting, and swift emotional reactivity.",
+    "summary_hi": "वात प्रकृति में रूक्ष, लघु, चल और शीत गुण प्रधान होते हैं: दुबला व रूखा शरीर, जोड़ों में शब्द, हल्की नींद, शीत असहिष्णुता, शीघ्र ग्रहण व शीघ्र विस्मरण।"
+  },
+  {
+    "shloka_id": "Su.Sha.4/64",
+    "text": "Sushruta Samhita, Sharira Sthana 4/64-67",
+    "tags": [
+      "V",
+      "vata",
+      "traits",
+      "sleep",
+      "speech"
+    ],
+    "sanskrit": "तत्र वातप्रकृतिः प्रजागरूकः शीतद्वेषी... चलमतिः... स्फुटितकरचरणोऽल्पकेशश्मश्रुः।",
+    "iast": "Tatra vataprakritih prajagarukah shitadveshi... chalamatir... sphutita-kara-charano alpa-kesha-shmashruh.",
+    "summary_en": "Sushruta describes Vata Prakriti individuals as light sleepers (Prajagaruka), intolerant to cold (Shitadveshi), quick-minded/restless, with dry cracked palms/soles and thin/dry hair.",
+    "summary_hi": "सुश्रुत के अनुसार वात प्रकृति व्यक्ति कम व हल्की नींद वाले (प्रजागरूक), ठंड से द्वेष करने वाले, चंचल मन वाले तथा फटे हाथ-पैर व रूखे बालों वाले होते हैं।"
+  },
+  {
+    "shloka_id": "A.H.Sha.3/84",
+    "text": "Ashtanga Hridaya, Sharira Sthana 3/84-89",
+    "tags": [
+      "V",
+      "vata",
+      "traits",
+      "diet",
+      "pathya"
+    ],
+    "sanskrit": "वातप्रकृतिः कृशो रूक्षः... प्रलापी शीघ्रगतिः स्वप्ने वियति गच्छति।",
+    "iast": "Vataprakritih krisho rukshah... pralapi shighragatih svapne viyati gacchati.",
+    "summary_en": "Vata constitution shows lean build, dry voice/skin, brisk movement, kinetic dreams of flying, and requires warm, unctuous (Snigdha), grounding Madhura-Amla-Lavana diet and regular routine.",
+    "summary_hi": "अष्टांग हृदय के अनुसार वात प्रकृति में कृशता, रूक्षता, तेज गति और आकाश में उड़ने के स्वप्न होते हैं; इनके लिए उष्ण, स्निग्ध व मधुर-अम्ल-लवण आहार पथ्य है।"
+  },
+  {
+    "shloka_id": "Ch.Su.20/13",
+    "text": "Charaka Samhita, Sutra Sthana 20/13",
+    "tags": [
+      "V",
+      "vata",
+      "chikitsa",
+      "pathya",
+      "lifestyle"
+    ],
+    "sanskrit": "मधुराम्ललवणस्निग्धोष्णैरुपक्रमैर्वातविकारान् साधयेत्।",
+    "iast": "Madhura-amla-lavana-snigdha-ushnair upakramair vatavikaran sadhayet.",
+    "summary_en": "Vata balance and Vata-Vikriti management rely on warm, unctuous (ghee/sesame oil Abhyanga), nourishing sweet, sour, and salty tastes, regular meal/sleep timings, and gentle grounding Yoga/Nadi Shodhana.",
+    "summary_hi": "वात के शमन हेतु मधुर, अम्ल, लवण रस, स्निग्ध व उष्ण आहार, अभ्यंग, नियमित दिनचर्या तथा शांत योगाभ्यास व नाड़ी शोधन प्राणायाम उपयोगी हैं।"
+  },
+  {
+    "shloka_id": "Ch.Vi.8/97",
+    "text": "Charaka Samhita, Vimana Sthana 8/97",
+    "tags": [
+      "P",
+      "pitta",
+      "traits",
+      "digestion",
+      "skin"
+    ],
+    "sanskrit": "पित्तमुष्णं तीक्ष्णं द्रवं विस्रमम्लं कटुकं च। तस्यौष्ण्यात्पित्तला उष्णसहाः... प्रभूतसृष्टमूत्रपुरीषस्वेदाः, क्षिप्रवलिपलितखालित्यदोषाः।",
+    "iast": "Pittam ushnam tikshnam dravam visram amlam katukam cha. Tasyoshnyat pittala ushnasahah... prabhuta-srishta-mutra-purisha-svedah, kshipra-vali-palita-khalitya-doshah.",
+    "summary_en": "Pitta Prakriti reflects Ushna (hot) and Tikshna (sharp) qualities: heat intolerance, sharp digestion (Tikshnagni), profuse sweating, soft/warm skin with moles, and tendency toward early graying or hair thinning.",
+    "summary_hi": "पित्त प्रकृति में उष्ण व तीक्ष्ण गुण होते हैं: गर्मी असहनशीलता, तीक्ष्ण अग्नि, अधिक पसीना, कोमल गर्म त्वचा, तिल-झाइयां तथा शीघ्र पलित-खालित्य की प्रवृत्ति।"
+  },
+  {
+    "shloka_id": "Su.Sha.4/68",
+    "text": "Sushruta Samhita, Sharira Sthana 4/68-71",
+    "tags": [
+      "P",
+      "pitta",
+      "traits",
+      "manasika",
+      "intellect"
+    ],
+    "sanskrit": "स्वेदनो दुर्गन्धः पीतशिथिलाङ्गस्ताम्रनखनयनतालुजिह्वौष्ठपाणिपादतलः... मेधावी निपुणमतिर्विगृह्य वक्ता तेजस्वी।",
+    "iast": "Svedano durgandhah pita-shithilangas tamra-nakha-nayana-talu-jihvoshtha-panipadatalah... medhavi nipunamatir vigrihya vakta tejasvi.",
+    "summary_en": "Sushruta highlights Pitta Prakriti's coppery/pinkish palms, nails, and eyes, brisk perspiration, sharp analytical intellect (Medhavi), persuasive speech, and courageous competitive drive.",
+    "summary_hi": "सुश्रुत के अनुसार पित्त प्रकृति में ताम्रवर्ण नख-नेत्र-हथेली, अधिक स्वेद, तीक्ष्ण मेधा, प्रखर वक्तृत्व और तेजस्वी व साहसी स्वभाव होता है।"
+  },
+  {
+    "shloka_id": "A.H.Sha.3/90",
+    "text": "Ashtanga Hridaya, Sharira Sthana 3/90-95",
+    "tags": [
+      "P",
+      "pitta",
+      "traits",
+      "anger",
+      "sleep"
+    ],
+    "sanskrit": "पित्तं वह्निस्ततः क्षुत्पिपासावन्तः... क्षिप्रकोपप्रसादाः मध्यमायुर्बलज्ञानाः।",
+    "iast": "Pittam vahnistatah kshut-pipasavantah... kshipra-kopa-prasadah madhyamayur-bala-jnanah.",
+    "summary_en": "Pitta constitution features strong hunger and thirst, moderate strength and sleep, quick anger that subsides quickly (Kshipra-Kopa-Prasada), and preference for cool environments.",
+    "summary_hi": "अष्टांग हृदय के अनुसार पित्त प्रकृति में तेज भूख-प्यास, मध्यम बल-निद्रा, शीघ्र क्रोध व शीघ्र शांति तथा शीतल वातावरण की प्रियता होती है।"
+  },
+  {
+    "shloka_id": "Ch.Su.20/16",
+    "text": "Charaka Samhita, Sutra Sthana 20/16",
+    "tags": [
+      "P",
+      "pitta",
+      "chikitsa",
+      "pathya",
+      "lifestyle"
+    ],
+    "sanskrit": "मधुरतिक्तकषायशीतैरुपक्रमैः पित्तविकारान् साधयेत्।",
+    "iast": "Madhura-tikta-kashaya-shitair upakramaih pittavikaran sadhayet.",
+    "summary_en": "Pitta balance relies on cooling, sweet, bitter, and astringent foods (Amla, ghee, coriander, coconut water), avoiding excess spice/fasting/midday sun, and practicing Sheetali/Sheetkari Pranayama and cooling restorative Yoga.",
+    "summary_hi": "पित्त शमन हेतु मधुर, तिक्त, कषाय व शीतल आहार (आंवला, घृत, धनिया, नारियल पानी), अत्यधिक तीखे-खट्टे से परहेज तथा शीतली प्राणायाम व शांत योगाभ्यास हितकारी हैं।"
+  },
+  {
+    "shloka_id": "Ch.Vi.8/96",
+    "text": "Charaka Samhita, Vimana Sthana 8/96",
+    "tags": [
+      "K",
+      "kapha",
+      "traits",
+      "sharirika",
+      "manasika"
+    ],
+    "sanskrit": "श्लेष्मा हि स्निग्धश्लक्ष्णमृदुमधुरसारसान्द्रमन्दस्तिमितगुरुशीतविज्जलाच्छः।... उपचितपरिपूर्णसर्वाङ्गाः, अल्पाग्निः, उत्तमबलः, चिरग्राही।",
+    "iast": "Shleshma hi snigdha-shlakshna-mridu-madhura-sara-sandra-manda-stimita-guru-shita-vijjala-acchah... upachita-paripurna-sarvangah, alpagnih, uttamabalah, chiragrahi.",
+    "summary_en": "Kapha Prakriti expresses Snigdha (unctuous), Guru (heavy), Sthira (stable), and Manda (slow) qualities: sturdy well-filled frame, smooth cool skin, mild appetite, high endurance (Uttama Bala), deep sleep, and calm durable memory.",
+    "summary_hi": "कफ प्रकृति में स्निग्ध, गुरु, स्थिर और मंद गुण होते हैं: सुगठित व पुष्ट शरीर, चिकनी ठंडी त्वचा, मंद अग्नि, उत्तम बल व सहनशक्ति, गहरी नींद और शांत व चिरस्थायी स्मृति।"
+  },
+  {
+    "shloka_id": "Su.Sha.4/72",
+    "text": "Sushruta Samhita, Sharira Sthana 4/72-76",
+    "tags": [
+      "K",
+      "kapha",
+      "traits",
+      "voice",
+      "hair"
+    ],
+    "sanskrit": "दूर्वेन्दीवरनिस्त्रिंशार्द्रारिष्टकशरकाण्डानाम्यतमवर्णाः... गम्भीरस्वराः, घनकुटिलनीलकेशाः, दृढवैराः।",
+    "iast": "Durvendivara-nistrimsha... gambhira-svarah, ghana-kutila-nilakesha, dridhavairah.",
+    "summary_en": "Sushruta notes Kapha Prakriti's clear luminous complexion, deep resonant voice (Gambhira Svara), thick dark wavy hair, steady loyalty, and prolonged emotional memory.",
+    "summary_hi": "सुश्रुत के अनुसार कफ प्रकृति में प्रसन्न वर्ण, गंभीर स्वर, घने काले घुंघराले बाल, स्थिर स्नेह और दीर्घकालिक भावनात्मक स्मृति होती है।"
+  },
+  {
+    "shloka_id": "A.H.Sha.3/96",
+    "text": "Ashtanga Hridaya, Sharira Sthana 3/96-103",
+    "tags": [
+      "K",
+      "kapha",
+      "traits",
+      "sleep",
+      "metabolism"
+    ],
+    "sanskrit": "श्लेष्मप्रकृतिः स्निग्धाङ्गः... क्षुत्तृष्णासन्तापक्लेशसहः, गूढस्निग्धश्लिष्टसन्धिः, प्रभूतनिद्रः।",
+    "iast": "Shleshmaprakritih snigdhangah... kshut-trishna-santapa-kleshasahah, gudha-snigdha-shlishta-sandhih, prabhutanidrah.",
+    "summary_en": "Kapha constitution tolerates hunger and fasting well, possesses cushioned stable joints with concealed tendons, enjoys prolonged deep sleep, and thrives with active lifestyle and light warm diet.",
+    "summary_hi": "अष्टांग हृदय के अनुसार कफ प्रकृति व्यक्ति भूख-प्यास सहने में सक्षम, सुदृढ़ व गूढ़ संधियों वाले और गहरी नींद वाले होते हैं; इन्हें सक्रिय दिनचर्या व हल्के उष्ण आहार की आवश्यकता होती है।"
+  },
+  {
+    "shloka_id": "Ch.Su.20/19",
+    "text": "Charaka Samhita, Sutra Sthana 20/19",
+    "tags": [
+      "K",
+      "kapha",
+      "chikitsa",
+      "pathya",
+      "lifestyle"
+    ],
+    "sanskrit": "कटुतिक्तकषायतीक्ष्णोष्णरूक्षैरुपक्रमैः श्लेष्मविकारान् साधयेत्।",
+    "iast": "Katu-tikta-kashaya-tikshna-ushna-rukshair upakramaih shleshmavikaran sadhayet.",
+    "summary_en": "Kapha balance uses warm, light, dry, spiced (pungent, bitter, astringent) foods like ginger, black pepper, barley, and old honey; regular vigorous exercise (Vyayama), avoiding daytime sleep (Divaswapna), and Surya Namaskar / Kapalabhati (if no hypertension).",
+    "summary_hi": "कफ शमन हेतु कटु, तिक्त, कषाय, उष्ण व लघु आहार (अदरक, काली मिर्च, जौ, पुराना शहद), नियमित व्यायाम, दिन में सोने से बचाव तथा सूर्य नमस्कार व कपालभाति (उच्च रक्तचाप न होने पर) उपयोगी हैं।"
+  },
+  {
+    "shloka_id": "A.H.Su.1/8",
+    "text": "Ashtanga Hridaya, Sutra Sthana 1/8",
+    "tags": [
+      "vayas",
+      "age",
+      "chronobiology",
+      "V",
+      "P",
+      "K"
+    ],
+    "sanskrit": "वयोऽहोरात्रिभुक्तानां तेऽन्तमध्यादिगाः क्रमात्।",
+    "iast": "Vayo-horatri-bhuktanam te anta-madhya-adigah kramat.",
+    "summary_en": "Kapha naturally predominates in early life (Bala), Pitta in middle adulthood (Madhya), and Vata in older age (Vriddha). Age-related physiological shift must be separated from pathological Vikriti.",
+    "summary_hi": "बाल्यावस्था में कफ, मध्यमावस्था (युवा/प्रौढ़) में पित्त और वृद्धावस्था में वात की स्वाभाविक प्रधानता होती है। आयुजन्य स्वाभाविक परिवर्तन को विकृति से अलग समझना चाहिए।"
+  },
+  {
+    "shloka_id": "Ch.Vi.8/101",
+    "text": "Charaka Samhita, Vimana Sthana 8/101",
+    "tags": [
+      "vikriti",
+      "confounder",
+      "diagnosis",
+      "safety"
+    ],
+    "sanskrit": "विकृतिं तु दोषदूष्यप्रकृतिदेशकालबलविशेषेण परीक्षेत।",
+    "iast": "Vikritim tu dosha-dushya-prakriti-desha-kala-bala-visheshena pariksheta.",
+    "summary_en": "Current imbalance (Vikriti) must be examined separately from natal Prakriti, accounting for active disease, tissue involvement, season, climate, and patient strength (Bala).",
+    "summary_hi": "वर्तमान रोग अवस्था (विकृति) का परीक्षण जन्मजात प्रकृति से अलग करते हुए दोष, दूष्य, देश, काल और रोगी बल के अनुसार करना चाहिए।"
+  },
+  {
+    "shloka_id": "A.H.Su.2/1",
+    "text": "Ashtanga Hridaya, Sutra Sthana 2/1-10",
+    "tags": [
+      "dinacharya",
+      "lifestyle",
+      "preventive",
+      "V",
+      "P",
+      "K"
+    ],
+    "sanskrit": "ब्राह्मे मुहूर्त उत्तिष्ठेत् स्वस्थो रक्षार्थमायुषः। अभ्यङ्गमाचरेन्नित्यं स जराश्रमवातहा।",
+    "iast": "Brahme muhurta uttishthet svastho rakshartham ayushah. Abhyangam acharennityam sa jara-shrama-vataha.",
+    "summary_en": "Preventive Dinacharya includes early waking aligned with circadian rhythm, tongue cleaning, tailored Abhyanga (oil massage, vital for Vata), and calibrated Vyayama (vital for Kapha, moderate for Pitta/Vata).",
+    "summary_hi": "स्वस्थ दिनचर्या में प्रातः जागरण, जिह्वा निर्लेखन, प्रकृति अनुसार अभ्यंग (वात हेतु श्रेष्ठ) और उचित व्यायाम (कफ हेतु विशेष लाभकारी) शामिल हैं।"
+  },
+  {
+    "shloka_id": "Ch.Su.6/4",
+    "text": "Charaka Samhita, Sutra Sthana 6/4-8",
+    "tags": [
+      "ritucharya",
+      "season",
+      "diet",
+      "V",
+      "P",
+      "K"
+    ],
+    "sanskrit": "तस्याशिताद्यादाहाराद्बलं वर्णश्च वर्धते। तस्यर्तुसात्म्यं विदितं चेष्टाहारव्यपाश्रयम्।",
+    "iast": "Tasyashitadyad aharad balam varnashcha vardhate. Tasyartusatmyam viditam cheshtahara-vyapashrayam.",
+    "summary_en": "Ritucharya adapts food and routine to seasonal Dosha shifts: protect Vata in cold/windy Varsha-Hemanta, cool Pitta in Sharad/Grishma, and lighten Kapha in Vasanta.",
+    "summary_hi": "ऋतुचर्या के अनुसार वर्षा-हेमंत में वात, शरद-ग्रीष्म में पित्त तथा वसंत में कफ के संतुलन हेतु आहार-विहार में परिवर्तन करना चाहिए।"
+  },
+  {
+    "shloka_id": "Su.Su.15/41",
+    "text": "Sushruta Samhita, Sutra Sthana 15/41",
+    "tags": [
+      "swastha",
+      "wellness",
+      "safety",
+      "integrative"
+    ],
+    "sanskrit": "समदोषः समाग्निश्च समधातुमलक्रियः। प्रसन्नात्मेन्द्रियमनाः स्वस्थ इत्यभिधीयते॥",
+    "iast": "Samadoshah samagnishcha samadhatu-malakriyah. Prasannatmendriya-manah svastha ityabhidhiyate.",
+    "summary_en": "True health (Swastha) integrates balanced Dosha, Agni (metabolism), Dhatus (tissues), Mala (excretion), and calm mental-sensory clarity—guiding both preventive Prakriti care and clinical referral when imbalance persists.",
+    "summary_hi": "संतुलित दोष, सम अग्नि, सम धातु व मलक्रिया तथा प्रसन्न मन-इंद्रियां ही सच्चे स्वास्थ्य (स्वस्थ) के लक्षण हैं।"
+  }
+]

@@ -1,0 +1,682 @@
+[
+  {
+    "id": "V01",
+    "dosha": "V",
+    "domain": "CD1",
+    "layer": "S",
+    "is_anchor": true,
+    "contrast_with": [
+      "K",
+      "P"
+    ],
+    "confounders": [
+      "endocrine_thyroid",
+      "crash_diet_sleep",
+      "pregnancy_postpartum"
+    ],
+    "trait_en": "Lean Body Frame",
+    "question_en": "Throughout adulthood (excluding illness), has your natural build been lean, narrow-shouldered, and lightly framed?",
+    "question_hi": "वयस्क जीवन में (बिना किसी बीमारी के) क्या आपका प्राकृतिक शरीर दुबला-पतला, संकरे कंधों वाला और हल्के ढांचे का रहा है?",
+    "classical_lakshana": "Ruksha, Laghu, Apachita & Alpa Sharira (Ch.Vi.8/98)",
+    "biomedical_correlate": "Ectomorphic somatotype; low lean and adipose mass index"
+  },
+  {
+    "id": "V04",
+    "dosha": "V",
+    "domain": "CD1",
+    "layer": "S",
+    "is_anchor": false,
+    "contrast_with": [
+      "K",
+      "P"
+    ],
+    "confounders": [],
+    "trait_en": "Joint Crepitus (Popping/Clicking)",
+    "question_en": "Do your joints (knees, ankles, fingers, shoulders, or neck) frequently make cracking, popping, or clicking sounds during routine movement?",
+    "question_hi": "क्या सामान्य हिलने-डुलने पर आपके जोड़ों (घुटने, उंगलियां, कंधे या गर्दन) से बार-बार चटकने या कट-कट की आवाज आती है?",
+    "classical_lakshana": "Vishada Guna; Satata Sandhi-Shabda (Ch.Vi.8/98)",
+    "biomedical_correlate": "Physiological articular cavitation; lower synovial viscosity"
+  },
+  {
+    "id": "V11",
+    "dosha": "V",
+    "domain": "CD2",
+    "layer": "S",
+    "is_anchor": false,
+    "contrast_with": [
+      "K",
+      "P"
+    ],
+    "confounders": [
+      "endocrine_thyroid"
+    ],
+    "trait_en": "Dry Rough Skin",
+    "question_en": "Is your skin naturally dry, thin, rough, or prone to flakiness, especially in dry weather or air-conditioned rooms?",
+    "question_hi": "क्या आपकी त्वचा प्राकृतिक रूप से रूखी, पतली, खुरदरी रहती है और शुष्क मौसम या एसी में जल्दी सूखने लगती है?",
+    "classical_lakshana": "Ruksha & Parusha Twak (Ch.Vi.8/98; A.H.Sha.3/84)",
+    "biomedical_correlate": "Low sebaceous secretion; elevated transepidermal water loss (TEWL)"
+  },
+  {
+    "id": "V13",
+    "dosha": "V",
+    "domain": "CD2",
+    "layer": "S",
+    "is_anchor": false,
+    "contrast_with": [
+      "K",
+      "P"
+    ],
+    "confounders": [
+      "endocrine_thyroid"
+    ],
+    "trait_en": "Dry Brittle Hair",
+    "question_en": "Is your scalp hair naturally dry, coarse, frizzy, thin, or brittle with frequent split ends?",
+    "question_hi": "क्या आपके बाल प्राकृतिक रूप से रूखे, पतले, बेजान या जल्दी टूटने और दोमुंहे होने वाले हैं?",
+    "classical_lakshana": "Parusha Kesha, Shmashru & Loma (Ch.Vi.8/98)",
+    "biomedical_correlate": "Reduced follicular sebum coating; dry keratin cuticle"
+  },
+  {
+    "id": "V20",
+    "dosha": "V",
+    "domain": "CD3",
+    "layer": "K",
+    "is_anchor": true,
+    "contrast_with": [
+      "P",
+      "K"
+    ],
+    "confounders": [
+      "acute_fever",
+      "medications",
+      "pregnancy_postpartum"
+    ],
+    "trait_en": "Irregular Appetite (Vishamagni)",
+    "question_en": "Does your hunger vary unpredictably from day to day—feeling sharply hungry on some days and having minimal appetite on others?",
+    "question_hi": "क्या आपकी भूख अनियमित रहती है—कभी बहुत तेज भूख लगती है और कभी बिल्कुल भूख नहीं लगती?",
+    "classical_lakshana": "Vishamagni; Laghu Ahara (Ch.Vi.6/12)",
+    "biomedical_correlate": "Irregular ghrelin-leptin cycling; autonomic appetite modulation"
+  },
+  {
+    "id": "V28",
+    "dosha": "V",
+    "domain": "CD3",
+    "layer": "K",
+    "is_anchor": false,
+    "contrast_with": [
+      "P"
+    ],
+    "confounders": [
+      "acute_fever",
+      "endocrine_thyroid"
+    ],
+    "trait_en": "Cold Weather Intolerance",
+    "question_en": "Do you feel cold and uncomfortable in winter, windy weather, or air-conditioned rooms much sooner than others around you?",
+    "question_hi": "क्या आपको ठंड, तेज हवा या एसी कमरे में दूसरों की तुलना में बहुत जल्दी ठंड और असहजता महसूस होती है?",
+    "classical_lakshana": "Shita Asahishnuta; Shita-Dweshi (Ch.Vi.8/98)",
+    "biomedical_correlate": "Lower thermal comfort threshold; reduced insulating adipose layer"
+  },
+  {
+    "id": "V09",
+    "dosha": "V",
+    "domain": "CD4",
+    "layer": "K",
+    "is_anchor": false,
+    "contrast_with": [
+      "K"
+    ],
+    "confounders": [
+      "acute_fever"
+    ],
+    "trait_en": "Brisk Variable Gait",
+    "question_en": "Is your natural walking style brisk, light-footed, and quick, often with rapid directional shifts or restless movement?",
+    "question_hi": "क्या आपकी स्वाभाविक चाल तेज, हल्की और चंचल है, और आप अक्सर जल्दी-जल्दी कदम बढ़ाते हैं?",
+    "classical_lakshana": "Laghu Chapala Gati & Cheshta (Ch.Vi.8/98)",
+    "biomedical_correlate": "High gait cadence; low ground-reaction force biomechanics"
+  },
+  {
+    "id": "V29",
+    "dosha": "V",
+    "domain": "CD4",
+    "layer": "K",
+    "is_anchor": false,
+    "contrast_with": [
+      "P"
+    ],
+    "confounders": [
+      "endocrine_thyroid",
+      "medications"
+    ],
+    "trait_en": "Cold Hands & Feet",
+    "question_en": "Are your fingers, toes, hands, and feet frequently cold to the touch, even in mild weather?",
+    "question_hi": "क्या सामान्य मौसम में भी आपके हाथ, पैर और उंगलियां छूने पर अक्सर ठंडे रहते हैं?",
+    "classical_lakshana": "Pratata Shitaka (Ch.Vi.8/98)",
+    "biomedical_correlate": "Heightened peripheral alpha-adrenergic vasoconstriction"
+  },
+  {
+    "id": "V31",
+    "dosha": "V",
+    "domain": "CD5",
+    "layer": "K",
+    "is_anchor": false,
+    "contrast_with": [
+      "K",
+      "P"
+    ],
+    "confounders": [
+      "crash_diet_sleep",
+      "medications",
+      "acute_fever"
+    ],
+    "trait_en": "Light Interrupted Sleep",
+    "question_en": "Are you naturally a light sleeper who wakes up easily from minor sounds, light changes, or movement?",
+    "question_hi": "क्या आपकी नींद प्राकृतिक रूप से हल्की है और जरा सी आहट या रोशनी से आसानी से टूट जाती है?",
+    "classical_lakshana": "Jagaruka; Alpa Nidra (Ch.Vi.8/98; A.H.Sha.3/85)",
+    "biomedical_correlate": "Low auditory arousal threshold; fragmented sleep architecture"
+  },
+  {
+    "id": "V16",
+    "dosha": "V",
+    "domain": "CD5",
+    "layer": "K",
+    "is_anchor": false,
+    "contrast_with": [
+      "K",
+      "P"
+    ],
+    "confounders": [
+      "acute_fever"
+    ],
+    "trait_en": "Dry Thin Raspy Voice",
+    "question_en": "Is your natural voice somewhat dry, thin, low-volume, or prone to hoarseness after talking for a long time?",
+    "question_hi": "क्या आपकी स्वाभाविक आवाज थोड़ी रूखी, पतली या देर तक बोलने पर जल्दी बैठने वाली है?",
+    "classical_lakshana": "Ruksha, Kshaama, Bhinna, Jarjara Svara (Ch.Vi.8/98)",
+    "biomedical_correlate": "Lower laryngeal mucosal hydration; vocal fold tension"
+  },
+  {
+    "id": "V37",
+    "dosha": "V",
+    "domain": "CD6",
+    "layer": "M",
+    "is_anchor": false,
+    "contrast_with": [
+      "K"
+    ],
+    "confounders": [],
+    "trait_en": "Fast Grasp, Faster Forgetting",
+    "question_en": "Do you grasp new ideas very quickly, yet tend to forget routine details or names unless you actively review them?",
+    "question_hi": "क्या आप नई बातें बहुत जल्दी समझ लेते हैं, लेकिन नियमित अभ्यास न करने पर नाम या छोटे विवरण जल्दी भूल भी जाते हैं?",
+    "classical_lakshana": "Shighra Shruta-Grahana; Alpa Smriti (Ch.Vi.8/98)",
+    "biomedical_correlate": "High cognitive processing speed with faster memory decay curve"
+  },
+  {
+    "id": "V45",
+    "dosha": "V",
+    "domain": "CD6",
+    "layer": "M",
+    "is_anchor": true,
+    "contrast_with": [
+      "P",
+      "K"
+    ],
+    "confounders": [
+      "medications",
+      "crash_diet_sleep"
+    ],
+    "trait_en": "Anxiety-First Stress Response",
+    "question_en": "Under sudden pressure or uncertainty, is your first emotional reaction worry, nervousness, or mental restlessness (rather than anger or quiet withdrawal)?",
+    "question_hi": "अचानक तनाव या अनिश्चितता की स्थिति में आपकी पहली प्रतिक्रिया चिंता, घबराहट या मानसिक बेचैनी होती है (गुस्से या चुप्पी के बजाय)?",
+    "classical_lakshana": "Shighra Trasa & Kshobha (Ch.Vi.8/98)",
+    "biomedical_correlate": "Trait anxiety; sympathetic hypervigilance reactivity"
+  },
+  {
+    "id": "P01",
+    "dosha": "P",
+    "domain": "CD1",
+    "layer": "S",
+    "is_anchor": false,
+    "contrast_with": [
+      "V",
+      "K"
+    ],
+    "confounders": [
+      "endocrine_thyroid",
+      "crash_diet_sleep"
+    ],
+    "trait_en": "Medium Proportional Build",
+    "question_en": "Do you have a moderate, proportional medium body frame where weight stays fairly responsive to diet and exercise?",
+    "question_hi": "क्या आपका शरीर मध्यम और संतुलित ढांचे का है, और खान-पान या व्यायाम से वजन अनुमान के अनुसार नियंत्रित रहता है?",
+    "classical_lakshana": "Madhyama Pramana & Bala (Ch.Vi.8/97)",
+    "biomedical_correlate": "Mesomorphic somatotype; balanced lean-to-adipose ratio"
+  },
+  {
+    "id": "P06",
+    "dosha": "P",
+    "domain": "CD1",
+    "layer": "S",
+    "is_anchor": false,
+    "contrast_with": [
+      "V",
+      "K"
+    ],
+    "confounders": [],
+    "trait_en": "Reddish Warm Palms & Easy Flushing",
+    "question_en": "Do your palms, soles, or face have a noticeable warm pinkish/reddish tint and flush easily during heat or mild exertion?",
+    "question_hi": "क्या आपकी हथेलियां, तलवे या चेहरा स्वाभाविक रूप से गर्म व गुलाबी-लाल रहते हैं और धूप या मेहनत से जल्दी लाल हो जाते हैं?",
+    "classical_lakshana": "Tamra Kara-Charana & Ushna Twak (Su.Sha.4/68)",
+    "biomedical_correlate": "High peripheral capillary perfusion and brisk cutaneous vasodilation"
+  },
+  {
+    "id": "P11",
+    "dosha": "P",
+    "domain": "CD2",
+    "layer": "S",
+    "is_anchor": true,
+    "contrast_with": [
+      "V",
+      "K"
+    ],
+    "confounders": [
+      "acute_fever"
+    ],
+    "trait_en": "Warm Soft Skin With Moles/Freckles",
+    "question_en": "Is your skin naturally warm, soft, sensitive to sunburn/rashes, and marked by noticeable moles or freckles?",
+    "question_hi": "क्या आपकी त्वचा प्राकृतिक रूप से गर्म, कोमल, धूप से जल्दी लाल होने वाली है और उस पर तिल या झाइयां अधिक हैं?",
+    "classical_lakshana": "Ushna, Mridu Twak; Piplu, Vyanga, Tilakalaka (Ch.Vi.8/97)",
+    "biomedical_correlate": "Elevated cutaneous blood flow; lower minimal erythema dose (MED)"
+  },
+  {
+    "id": "P17",
+    "dosha": "P",
+    "domain": "CD2",
+    "layer": "S",
+    "is_anchor": false,
+    "contrast_with": [
+      "K",
+      "V"
+    ],
+    "confounders": [
+      "endocrine_thyroid",
+      "medications"
+    ],
+    "trait_en": "Early Graying or Hair Thinning",
+    "question_en": "Have you noticed fine, silky hair with earlier graying or thinning compared to peers of the same age?",
+    "question_hi": "क्या आपके बाल मुलायम और बारीक हैं, और अपनी उम्र के लोगों की तुलना में जल्दी सफेद या पतले होने लगे हैं?",
+    "classical_lakshana": "Kshipra Palita & Khalitya; Kapila Mridu Kesha (Ch.Vi.8/97)",
+    "biomedical_correlate": "Follicular oxidative stress; heightened 5-alpha-reductase/DHT sensitivity"
+  },
+  {
+    "id": "P21",
+    "dosha": "P",
+    "domain": "CD3",
+    "layer": "K",
+    "is_anchor": true,
+    "contrast_with": [
+      "K",
+      "V"
+    ],
+    "confounders": [
+      "acute_fever",
+      "endocrine_thyroid",
+      "medications"
+    ],
+    "trait_en": "Sharp Punctual Appetite (Tikshnagni)",
+    "question_en": "Do you have a strong, sharp, punctual appetite and feel irritable, headachy, or restless if a meal is delayed?",
+    "question_hi": "क्या आपको रोज समय पर बहुत तेज भूख लगती है और भोजन में देरी होने पर चिड़चिड़ापन, सिरदर्द या बेचैनी होने लगती है?",
+    "classical_lakshana": "Tikshna Agni; Prabhuta Ashana; Kshut-Asaha (Ch.Vi.8/97)",
+    "biomedical_correlate": "Elevated basal metabolic rate; brisk preprandial ghrelin & catecholamine surge"
+  },
+  {
+    "id": "P30",
+    "dosha": "P",
+    "domain": "CD3",
+    "layer": "K",
+    "is_anchor": false,
+    "contrast_with": [
+      "V",
+      "K"
+    ],
+    "confounders": [
+      "acute_fever",
+      "endocrine_thyroid"
+    ],
+    "trait_en": "Heat Intolerance & Profuse Sweating",
+    "question_en": "Do you strongly dislike summer heat and sweat profusely with noticeable body odor even during light activity?",
+    "question_hi": "क्या आपको गर्मी बिल्कुल बर्दाश्त नहीं होती और हल्के काम में भी अधिक पसीना व पसीने की तेज गंध आती है?",
+    "classical_lakshana": "Ushna Asahishnuta; Prabhuta Visra Sweda (Ch.Vi.8/97)",
+    "biomedical_correlate": "Elevated endogenous thermogenesis; low cholinergic sudomotor threshold"
+  },
+  {
+    "id": "P34",
+    "dosha": "P",
+    "domain": "CD4",
+    "layer": "K",
+    "is_anchor": false,
+    "contrast_with": [
+      "V",
+      "K"
+    ],
+    "confounders": [
+      "acute_fever",
+      "medications"
+    ],
+    "trait_en": "Full Bounding Pulse & Brisk Tempo",
+    "question_en": "Do you move with a decisive, purposeful pace and feel a strong, full, prominent pulse during activity or mild heat?",
+    "question_hi": "क्या आपकी चाल सधी हुई व उद्देश्यपूर्ण रहती है और हल्की गर्मी या मेहनत में नाड़ी तेज व स्पष्ट महसूस होती है?",
+    "classical_lakshana": "Manduka-Gati Nadi tendency; Madhyama Bala (Su.Sha.4/68)",
+    "biomedical_correlate": "Vigorous stroke volume, pulse pressure, and goal-directed psychomotor tempo"
+  },
+  {
+    "id": "P35",
+    "dosha": "P",
+    "domain": "CD4",
+    "layer": "K",
+    "is_anchor": false,
+    "contrast_with": [
+      "V",
+      "K"
+    ],
+    "confounders": [
+      "acute_fever"
+    ],
+    "trait_en": "Consistently Warm Extremities",
+    "question_en": "Do your hands, feet, and forehead feel consistently warm to the touch even during cool weather?",
+    "question_hi": "क्या ठंडे मौसम में भी आपके हाथ, पैर और माथा छूने पर अक्सर गर्म महसूस होते हैं?",
+    "classical_lakshana": "Ushna Guna in Rasa-Rakta (Ch.Vi.8/97)",
+    "biomedical_correlate": "Sustained acral arteriovenous shunt patency; active heat dissipation"
+  },
+  {
+    "id": "P42",
+    "dosha": "P",
+    "domain": "CD5",
+    "layer": "K",
+    "is_anchor": false,
+    "contrast_with": [
+      "K",
+      "V"
+    ],
+    "confounders": [
+      "crash_diet_sleep"
+    ],
+    "trait_en": "Moderate Heat-Sensitive Sleep",
+    "question_en": "Is your natural sleep moderate (6–7.5 hours) and restorative, but easily disturbed if the room is warm or bedding is heavy?",
+    "question_hi": "क्या आपकी नींद मध्यम (6 से 7.5 घंटे) व गहरी रहती है, लेकिन कमरा गर्म होने या भारी ओढ़ने पर जल्दी टूट जाती है?",
+    "classical_lakshana": "Madhyama Nidra; Sheeta-Kama (A.H.Sha.3/92)",
+    "biomedical_correlate": "Consolidated sleep architecture sensitive to nocturnal core-temperature nadir"
+  },
+  {
+    "id": "P44",
+    "dosha": "P",
+    "domain": "CD5",
+    "layer": "K",
+    "is_anchor": false,
+    "contrast_with": [
+      "V",
+      "K"
+    ],
+    "confounders": [],
+    "trait_en": "Crisp Articulate Persuasive Speech",
+    "question_en": "Is your speaking voice clear, sharp, and incisive, with a direct, logical, and debate-ready communication style?",
+    "question_hi": "क्या आपकी आवाज स्पष्ट, तेज और प्रभावी है, और आप सीधे, तार्किक व सटीक ढंग से बात रखते हैं?",
+    "classical_lakshana": "Spashta/Tikshna Swara; Pragalbha Vakta (Su.Sha.4/69)",
+    "biomedical_correlate": "Firm vocal fold adduction; rapid left-prefrontal syntactic integration"
+  },
+  {
+    "id": "P51",
+    "dosha": "P",
+    "domain": "CD6",
+    "layer": "M",
+    "is_anchor": false,
+    "contrast_with": [
+      "V",
+      "K"
+    ],
+    "confounders": [],
+    "trait_en": "Sharp Analytical Drive",
+    "question_en": "Are you naturally sharp, structured, competitive, and driven by measurable goals and high standards of precision?",
+    "question_hi": "क्या आप स्वाभाविक रूप से तीक्ष्ण बुद्धि वाले, व्यवस्थित, महत्वाकांक्षी और सटीक लक्ष्य प्राप्त करने के प्रति समर्पित हैं?",
+    "classical_lakshana": "Medhavi, Nipuna Mati, Tejasvi (Su.Sha.4/69)",
+    "biomedical_correlate": "High fluid reasoning speed; dopaminergic approach motivation"
+  },
+  {
+    "id": "P55",
+    "dosha": "P",
+    "domain": "CD6",
+    "layer": "M",
+    "is_anchor": true,
+    "contrast_with": [
+      "K",
+      "V"
+    ],
+    "confounders": [
+      "medications",
+      "crash_diet_sleep"
+    ],
+    "trait_en": "Quick Anger, Quick Cool-Down",
+    "question_en": "When facing inefficiency, unfairness, or delay, do you flare up with sharp irritation or anger quickly—and cool down once resolved?",
+    "question_hi": "लापरवाही, अन्याय या देरी होने पर क्या आपको बहुत जल्दी तेज गुस्सा या चिड़चिड़ापन आता है और समाधान होने पर शांत भी हो जाता है?",
+    "classical_lakshana": "Kshipra Kopa & Kshipra Prasada (A.H.Sha.3/94)",
+    "biomedical_correlate": "Short amygdala-sympathetic latency with prompt prefrontal-vagal recovery"
+  },
+  {
+    "id": "K01",
+    "dosha": "K",
+    "domain": "CD1",
+    "layer": "S",
+    "is_anchor": true,
+    "contrast_with": [
+      "V",
+      "P"
+    ],
+    "confounders": [],
+    "trait_en": "Broad Sturdy Skeletal Frame",
+    "question_en": "Do you have a broad, sturdy, well-filled skeletal frame with wide shoulders/chest, broad wrists, and deeply concealed veins?",
+    "question_hi": "क्या आपका शरीर चौड़ा, मजबूत और सुगठित ढांचे का है (चौड़े कंधे, मजबूत कलाई और दबी हुई नसें)?",
+    "classical_lakshana": "Prithu, Upachita, Paripurna Sharira; Gudha Sira (Ch.Vi.8/96)",
+    "biomedical_correlate": "Endomorphic-mesomorphic somatotype; high skeletal bone mineral density"
+  },
+  {
+    "id": "K04",
+    "dosha": "K",
+    "domain": "CD1",
+    "layer": "S",
+    "is_anchor": false,
+    "contrast_with": [
+      "V",
+      "P"
+    ],
+    "confounders": [
+      "endocrine_thyroid",
+      "medications",
+      "pregnancy_postpartum"
+    ],
+    "trait_en": "Easy Weight Gain, Slow Loss",
+    "question_en": "Do you gain body weight easily and find it slow to lose weight even when watching your food intake?",
+    "question_hi": "क्या आपका वजन आसानी से बढ़ जाता है और कम भोजन करने पर भी वजन धीरे-धीरे कम होता है?",
+    "classical_lakshana": "Guru, Upachita Mamsa-Meda (Ch.Vi.8/96)",
+    "biomedical_correlate": "Energy-conserving thrifty metabolism; lower resting energy expenditure"
+  },
+  {
+    "id": "K11",
+    "dosha": "K",
+    "domain": "CD2",
+    "layer": "S",
+    "is_anchor": false,
+    "contrast_with": [
+      "V",
+      "P"
+    ],
+    "confounders": [],
+    "trait_en": "Thick Cool Smooth Hydrated Skin",
+    "question_en": "Is your skin naturally thick, smooth, cool, well-hydrated, and resistant to dryness or early fine lines?",
+    "question_hi": "क्या आपकी त्वचा प्राकृतिक रूप से मोटी, चिकनी, ठंडी, नमी से भरपूर है और उस पर झुर्रियां देर से आती हैं?",
+    "classical_lakshana": "Snigdha, Shlakshna, Sheeta, Prasanna Twak (Ch.Vi.8/96)",
+    "biomedical_correlate": "High dermal thickness; intact lipid barrier; low TEWL"
+  },
+  {
+    "id": "K16",
+    "dosha": "K",
+    "domain": "CD2",
+    "layer": "S",
+    "is_anchor": false,
+    "contrast_with": [
+      "V",
+      "P"
+    ],
+    "confounders": [
+      "endocrine_thyroid"
+    ],
+    "trait_en": "Thick Dense Dark Hair",
+    "question_en": "Is your scalp hair naturally thick, dense, dark, lustrous, wavy, and well-retained over time?",
+    "question_hi": "क्या आपके बाल प्राकृतिक रूप से घने, मोटे, काले, चमकदार और मजबूत हैं?",
+    "classical_lakshana": "Ghana, Kutila, Snigdha Kesha (Su.Sha.4/72)",
+    "biomedical_correlate": "High follicular density; thick hair-shaft diameter; rich eumelanin"
+  },
+  {
+    "id": "K21",
+    "dosha": "K",
+    "domain": "CD3",
+    "layer": "K",
+    "is_anchor": false,
+    "contrast_with": [
+      "P",
+      "V"
+    ],
+    "confounders": [
+      "acute_fever",
+      "endocrine_thyroid"
+    ],
+    "trait_en": "Mild Steady Appetite & Easy Fasting",
+    "question_en": "Is your appetite mild and unhurried, allowing you to skip or delay a meal comfortably without irritability or weakness?",
+    "question_hi": "क्या आपकी भूख मंद और स्थिर रहती है, और आप बिना चिड़चिड़े हुए या कमजोरी महसूस किए आसानी से उपवास या भोजन में देरी सहन कर लेते हैं?",
+    "classical_lakshana": "Manda Agni; Alpa Kshudha; Kshut-Saha (Ch.Vi.8/96)",
+    "biomedical_correlate": "Lower BMR; abundant glycogen/adipose buffering; stable interprandial glycemia"
+  },
+  {
+    "id": "K30",
+    "dosha": "K",
+    "domain": "CD3",
+    "layer": "K",
+    "is_anchor": false,
+    "contrast_with": [
+      "P"
+    ],
+    "confounders": [
+      "acute_fever"
+    ],
+    "trait_en": "Damp-Cold Congestion Tendency",
+    "question_en": "Do you dislike cold, damp, or rainy weather and tend to feel sluggishness or throat/sinus mucus after heavy dairy or cold sweets?",
+    "question_hi": "क्या आपको ठंडा व नमी वाला मौसम पसंद नहीं है और भारी, ठंडे या मीठे भोजन के बाद सुस्ती या कफ-बलगम की प्रवृत्ति होती है?",
+    "classical_lakshana": "Sheeta Asahishnuta; Ushna-Ruksha Kama (A.H.Sha.3/98)",
+    "biomedical_correlate": "Cold-induced mucociliary slowing; pronounced postprandial vagal dominance"
+  },
+  {
+    "id": "K31",
+    "dosha": "K",
+    "domain": "CD4",
+    "layer": "K",
+    "is_anchor": false,
+    "contrast_with": [
+      "V",
+      "P"
+    ],
+    "confounders": [
+      "acute_fever"
+    ],
+    "trait_en": "High Endurance & Steady Gait",
+    "question_en": "Are you slow to start physical activity, yet possess strong physical stability, a calm steady gait, and high long-haul endurance once warmed up?",
+    "question_hi": "क्या आप शारीरिक काम शुरू करने में धीरे होते हैं, लेकिन एक बार शुरू करने पर आपकी सहनशक्ति, स्थिरता और लंबी क्षमता बहुत मजबूत रहती है?",
+    "classical_lakshana": "Uttama Bala; Sthira-Manda Gati (Ch.Vi.8/96)",
+    "biomedical_correlate": "High Type I oxidative muscle fiber proportion; energy-conserving locomotion"
+  },
+  {
+    "id": "K34",
+    "dosha": "K",
+    "domain": "CD4",
+    "layer": "K",
+    "is_anchor": false,
+    "contrast_with": [
+      "V",
+      "P"
+    ],
+    "confounders": [
+      "medications"
+    ],
+    "trait_en": "Calm Slow Pulse & Settled Posture",
+    "question_en": "Is your resting pulse naturally slow, broad, and steady, and can you sit quietly for long stretches without fidgeting?",
+    "question_hi": "क्या आपकी सामान्य नाड़ी धीमी, स्थिर व गंभीर रहती है और आप बिना बेचैनी के लंबे समय तक शांत बैठ सकते हैं?",
+    "classical_lakshana": "Hamsa-Gati Nadi tendency; Sthira Guna (Ch.Vi.8/96)",
+    "biomedical_correlate": "High resting parasympathetic (vagal) tone; lower resting HR; high HRV"
+  },
+  {
+    "id": "K41",
+    "dosha": "K",
+    "domain": "CD5",
+    "layer": "K",
+    "is_anchor": true,
+    "contrast_with": [
+      "V",
+      "P"
+    ],
+    "confounders": [
+      "medications",
+      "crash_diet_sleep"
+    ],
+    "trait_en": "Deep Prolonged Sleep",
+    "question_en": "Do you naturally enjoy deep, heavy, uninterrupted sleep (8+ hours) and wake up gradually with brief morning grogginess?",
+    "question_hi": "क्या आपको स्वाभाविक रूप से गहरी, लंबी और निर्बाध नींद (8 घंटे या अधिक) आती है और सुबह उठने में थोड़ा समय लगता है?",
+    "classical_lakshana": "Guru, Adhika Nidra (Ch.Vi.8/96; A.H.Sha.3/98)",
+    "biomedical_correlate": "High slow-wave (N3 delta) sleep depth; prolonged morning sleep inertia"
+  },
+  {
+    "id": "K44",
+    "dosha": "K",
+    "domain": "CD5",
+    "layer": "K",
+    "is_anchor": false,
+    "contrast_with": [
+      "V",
+      "P"
+    ],
+    "confounders": [],
+    "trait_en": "Deep Resonant Calm Voice",
+    "question_en": "Is your voice naturally deep, resonant, mellow, and soothing, with unhurried speech where you prefer listening before speaking?",
+    "question_hi": "क्या आपकी आवाज प्राकृतिक रूप से गंभीर, मधुर और शांत है, और आप सोच-समझकर धीमे बोलते हैं?",
+    "classical_lakshana": "Gambhira, Prasanna Swara; Manda Vak (Su.Sha.4/73)",
+    "biomedical_correlate": "Broad vocal-tract resonance; measured speech-motor tempo"
+  },
+  {
+    "id": "K52",
+    "dosha": "K",
+    "domain": "CD6",
+    "layer": "M",
+    "is_anchor": false,
+    "contrast_with": [
+      "V"
+    ],
+    "confounders": [],
+    "trait_en": "Methodical Learning, Durable Memory",
+    "question_en": "Do you take a little extra time to absorb new material thoroughly, but once learned, retain it reliably for years?",
+    "question_hi": "क्या आपको नई बातें समझने में थोड़ा अधिक समय लगता है, लेकिन एक बार सीखने के बाद वे वर्षों तक याद रहती हैं?",
+    "classical_lakshana": "Chira-Grahi; Chira-Smriti (Ch.Vi.8/96)",
+    "biomedical_correlate": "Deep semantic elaboration; durable hippocampal-neocortical consolidation"
+  },
+  {
+    "id": "K53",
+    "dosha": "K",
+    "domain": "CD6",
+    "layer": "M",
+    "is_anchor": true,
+    "contrast_with": [
+      "P",
+      "V"
+    ],
+    "confounders": [
+      "medications"
+    ],
+    "trait_en": "Calm Forgiving Temperament",
+    "question_en": "Is your baseline emotional nature calm, patient, forgiving, loyal, and slow to anger even during conflict?",
+    "question_hi": "क्या आपका मूल स्वभाव शांत, धैर्यवान, क्षमाशील और विवाद की स्थिति में भी जल्दी गुस्सा न करने वाला है?",
+    "classical_lakshana": "Shanta, Kshama, Alpa Kopa, Sthira-Sauhrida (Ch.Vi.8/96)",
+    "biomedical_correlate": "High baseline serotonergic-vagal affective stability; high amygdala threshold"
+  }
+]
